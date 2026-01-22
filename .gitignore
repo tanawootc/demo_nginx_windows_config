@@ -1,0 +1,8 @@
+contrib/
+docs/
+logs/
+temp/
+*.log
+*.tmp
+uploads/
+nginx.exe
